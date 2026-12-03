@@ -1,0 +1,16 @@
+{
+  "name": "Ribert Studio",
+  "short_name": "Ribert Studio",
+  "description": "Sus canciones con letra, acordes y karaoke, en el teléfono.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f0c0b",
+  "theme_color": "#0f0c0b",
+  "icons": [
+    { "src": "iconos/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "iconos/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
